@@ -261,7 +261,7 @@ export const projects: Project[] = [
       "A research platform for ICCN featuring a public portal and a CMS admin panel, built with a strict layered backend architecture supporting both internal CMS users and SSO-authenticated researchers.",
     githubUrl: "https://github.com/muktiabdii/iccn-backend",
     coverImage: "/images/iccn-cover.png",
-    category: "Backend Development",
+    category: "Web Development",
 
     overview: {
       problem:
